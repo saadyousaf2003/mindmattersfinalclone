@@ -16,12 +16,12 @@ import com.example.mindmatters.classes.Counsellor;
 /**
  * Detail fragment that shows the full student-facing profile and schedule for a counsellor.
  */
-public class StudentCounsellorDetailsFragment extends Fragment {
+public class CounsellorDetailsFragment extends Fragment {
     private static final String ARG_COUNSELLOR = "arg_counsellor";
 
     // Packs a counsellor into a details fragment instance.
-    public static StudentCounsellorDetailsFragment newInstance(Counsellor counsellor) {
-        StudentCounsellorDetailsFragment fragment = new StudentCounsellorDetailsFragment();
+    public static CounsellorDetailsFragment newInstance(Counsellor counsellor) {
+        CounsellorDetailsFragment fragment = new CounsellorDetailsFragment();
         Bundle args = new Bundle();
         args.putSerializable(ARG_COUNSELLOR, counsellor);
         fragment.setArguments(args);
@@ -29,14 +29,14 @@ public class StudentCounsellorDetailsFragment extends Fragment {
     }
 
     // Required empty constructor for fragment recreation.
-    public StudentCounsellorDetailsFragment() {
+    public CounsellorDetailsFragment() {
     }
 
     @Nullable
     @Override
     // Inflates the counsellor details layout.
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        return inflater.inflate(R.layout.fragment_student_counsellor_details, container, false);
+        return inflater.inflate(R.layout.fragment_counsellor_details, container, false);
     }
 
     @Override

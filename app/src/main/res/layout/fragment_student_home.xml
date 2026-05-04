@@ -116,7 +116,7 @@
         android:layout_marginTop="12dp"
         android:layout_weight="1"
         android:paddingBottom="12dp"
-        tools:listitem="@layout/item_student_counsellor_card" />
+        tools:listitem="@layout/item_counsellor_card" />
 
     <TextView
         android:id="@+id/empty_counsellors_text"

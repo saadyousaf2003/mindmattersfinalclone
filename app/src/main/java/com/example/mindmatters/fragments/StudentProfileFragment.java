@@ -96,7 +96,7 @@ public class StudentProfileFragment extends Fragment {
     private void openEditProfile() {
         requireActivity().getSupportFragmentManager()
                 .beginTransaction()
-                .replace(R.id.student_fragment_container, new StudentEditProfileFragment())
+                .replace(R.id.student_fragment_container, new EditProfileFragment())
                 .addToBackStack(null)
                 .commit();
     }
@@ -104,7 +104,7 @@ public class StudentProfileFragment extends Fragment {
     private void openAppointmentHistory() {
         requireActivity().getSupportFragmentManager()
                 .beginTransaction()
-                .replace(R.id.student_fragment_container, new StudentAppointmentHistoryFragment())
+                .replace(R.id.student_fragment_container, new AppointmentHistoryFragment())
                 .addToBackStack(null)
                 .commit();
     }

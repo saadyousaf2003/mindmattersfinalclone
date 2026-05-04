@@ -24,20 +24,20 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-public class StudentAppointmentHistoryFragment extends Fragment {
+public class AppointmentHistoryFragment extends Fragment {
     private final FirebaseFirestore db = FirebaseFirestore.getInstance();
     private final FirebaseAuth auth = FirebaseAuth.getInstance();
     private RecyclerView recyclerView;
     private ProgressBar progressBar;
     private TextView emptyText;
 
-    public StudentAppointmentHistoryFragment() {}
+    public AppointmentHistoryFragment() {}
 
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
                              @Nullable Bundle savedInstanceState) {
-        return inflater.inflate(R.layout.fragment_student_appointment_history, container, false);
+        return inflater.inflate(R.layout.fragment_appointment_history, container, false);
     }
 
     @Override

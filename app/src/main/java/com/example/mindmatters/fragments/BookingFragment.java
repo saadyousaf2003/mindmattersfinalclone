@@ -40,7 +40,7 @@ import java.util.Map;
  * Student booking fragment that lets a user choose a meeting mode and a weekly time slot for a counsellor.
  * Outstanding issues: rescheduling reuse, loading states, and old Firestore counsellor records are not fully handled.
  */
-public class StudentBookingFragment extends Fragment {
+public class BookingFragment extends Fragment {
     private static final String ARG_COUNSELLOR = "arg_counsellor";
     private static final String ARG_RESCHEDULED_APPOINTMENT = "arg_rescheduled_appointment";
 
@@ -57,16 +57,16 @@ public class StudentBookingFragment extends Fragment {
     private Appointment rescheduledAppointment;
 
     // Packs a counsellor into a booking fragment instance.
-    public static StudentBookingFragment newInstance(Counsellor counsellor) {
-        StudentBookingFragment fragment = new StudentBookingFragment();
+    public static BookingFragment newInstance(Counsellor counsellor) {
+        BookingFragment fragment = new BookingFragment();
         Bundle args = new Bundle();
         args.putSerializable(ARG_COUNSELLOR, counsellor);
         fragment.setArguments(args);
         return fragment;
     }
 
-    public static StudentBookingFragment newInstanceForReschedule(Counsellor counsellor, Appointment originalAppointment) {
-        StudentBookingFragment fragment = new StudentBookingFragment();
+    public static BookingFragment newInstanceForReschedule(Counsellor counsellor, Appointment originalAppointment) {
+        BookingFragment fragment = new BookingFragment();
         Bundle args = new Bundle();
         args.putSerializable(ARG_COUNSELLOR, counsellor);
         args.putSerializable(ARG_RESCHEDULED_APPOINTMENT, originalAppointment);
@@ -75,14 +75,14 @@ public class StudentBookingFragment extends Fragment {
     }
 
     // Required empty constructor for fragment recreation.
-    public StudentBookingFragment() {
+    public BookingFragment() {
     }
 
     @Nullable
     @Override
     // Inflates the booking layout.
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        return inflater.inflate(R.layout.fragment_student_booking, container, false);
+        return inflater.inflate(R.layout.fragment_booking, container, false);
     }
 
     @Override

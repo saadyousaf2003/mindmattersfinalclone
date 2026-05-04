@@ -25,7 +25,7 @@ import com.google.firebase.firestore.FirebaseFirestore;
  * Detail fragment for a booked appointment and its follow-up actions.
  * Outstanding issues: pre-session form actions are placeholders only. opens to LUMS website for now.
  */
-public class StudentAppointmentDetailsFragment extends Fragment
+public class AppointmentDetailsFragment extends Fragment
 {
     private static final String ARG_COUNSELLOR_NAME = "arg_counsellor_name";
     private static final String ARG_APPOINTMENT_DATE = "arg_appointment_date";
@@ -37,8 +37,8 @@ public class StudentAppointmentDetailsFragment extends Fragment
     private static final String ARG_APPOINTMENT = "arg_appointment";
     private final FirebaseFirestore db = FirebaseFirestore.getInstance();
 
-    public static StudentAppointmentDetailsFragment newInstance(Appointment appointment) {
-        StudentAppointmentDetailsFragment fragment = new StudentAppointmentDetailsFragment();
+    public static AppointmentDetailsFragment newInstance(Appointment appointment) {
+        AppointmentDetailsFragment fragment = new AppointmentDetailsFragment();
         Bundle args = new Bundle();
         args.putString(ARG_COUNSELLOR_NAME, appointment.getCounsellorName());
         args.putString(ARG_APPOINTMENT_DATE, appointment.getAppointmentDate());
@@ -54,14 +54,14 @@ public class StudentAppointmentDetailsFragment extends Fragment
     }
 
     // Required empty constructor for fragment recreation.
-    public StudentAppointmentDetailsFragment() {
+    public AppointmentDetailsFragment() {
     }
 
     @Nullable
     @Override
     // Inflates the appointment details layout.
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        return inflater.inflate(R.layout.fragment_student_appointment_details, container, false);
+        return inflater.inflate(R.layout.fragment_appointment_details, container, false);
     }
 
     @Override
